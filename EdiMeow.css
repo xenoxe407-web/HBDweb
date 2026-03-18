@@ -1,0 +1,39 @@
+body {
+  text-align: center;
+  margin-top: 30px;
+  font-family: "Courier";
+  background-color:#42939e;
+  color: #000000;
+} 
+
+img {
+  height: 400px;
+  width: auto;
+  padding: 10px;
+}
+
+#AddressQuestion {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.answerButton {
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  margin: 10px;
+  font-family: "courier";
+  margin-bottom: 20px;
+  background-color: #D3D9D4;
+  color: #000;
+  border-radius: 12px;
+  border: 2px solid #124E66;
+  box-shadow: 1px 1px 2px #D3D9D4;
+  transition: 0.3s;
+}
+
+.answerButton:hover {
+  background-color: #124E66;
+  color: #AED6F1;
+  border: 2px solid #124E66;
+  box-shadow: 1px 1px 2px #AED6F1;
+}

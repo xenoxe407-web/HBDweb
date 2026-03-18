@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Meowm</title>
+    <link rel="stylesheet" href="EdiMeow.css" />
+  </head>
+  <body>
+    <div id="AddressQuestion"><b>Bibigay mo address mo?</b></div>
+    <button class="answerButton" onclick="location.href='JokeOnleh.html'">
+      Oo
+    </button>
+    <button class="answerButton" id="noButton">Hindi o(╥﹏╥)o</button>
+    <br />
+    <img src="cat.gif" alt="cat asking question" class="responsive" />
+    <div style="font-size: 40px;"></div>
+
+    <script>
+      document
+        .getElementById("noButton")
+        .addEventListener("click", function () {
+          var yesButton = document.querySelector(
+            'button[onclick*="JokeOnleh.html"]'
+          );
+          var currentFontSize = parseInt(
+            window.getComputedStyle(yesButton).fontSize
+          );
+          yesButton.style.fontSize = currentFontSize + 10 + "px"; // Increase font size by 5px
+        });
+    </script>
+  </body>
+</html>
